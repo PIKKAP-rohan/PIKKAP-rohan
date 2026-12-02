@@ -67,5 +67,6 @@ Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/rohan-siddiqui-6a6b8a343
 - GitHub: https://github.com/PIKKAP-rohan
+- Email: rohansiddiqui586@gmail.com
 
 All security research and testing activities are conducted within authorized scopes.
