@@ -1,6 +1,7 @@
 Rohan Siddiqui | Web Application Security Researcher
-
 Web Application Security | API Security | Reconnaissance & Vulnerability Research
+
+🌐 **Portfolio:** https://pikkap-rohan.github.io
 
 I am a Web Application Security Researcher focused on identifying security weaknesses in web applications and APIs through structured reconnaissance, manual testing, and vulnerability research.
 
